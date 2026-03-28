@@ -1,0 +1,67 @@
+
+> my-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 524ms
+
+○ Compiling / ...
+⨯ Error: Invalid src prop (https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&q=80&w=2000) on `next/image`, hostname "images.unsplash.com" is not configured under images in your `next.config.js`
+See more info: https://nextjs.org/docs/messages/next-image-unconfigured-host
+    at ignore-listed frames {
+  digest: '2592466@E231'
+}
+ GET / 500 in 6.7s (next.js: 6.0s, application-code: 764ms)
+[browser] Uncaught Error: Invalid src prop (https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&q=80&w=2000) on `next/image`, hostname "images.unsplash.com" is not configured under images in your `next.config.js`
+See more info: https://nextjs.org/docs/messages/next-image-unconfigured-host
+    at Array.map (<anonymous>)
+    at Home (src/app/page.tsx:41:9)
+  39 |       {/* Cinematic Hero Section */}
+  40 |       <section className="relative h-[85vh] w-full bg-[#111111] overflow-hidden">
+> 41 |         <Image
+     |         ^
+  42 |           src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fi...
+  43 |           alt="Luxury Jewelry Collection"
+  44 |           fill
+⨯ Error: Invalid src prop (https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&q=80&w=2000) on `next/image`, hostname "images.unsplash.com" is not configured under images in your `next.config.js`
+See more info: https://nextjs.org/docs/messages/next-image-unconfigured-host
+    at ignore-listed frames {
+  digest: '2592466@E231'
+}
+ GET / 500 in 129ms (next.js: 6ms, application-code: 123ms)
+[browser] Uncaught Error: Invalid src prop (https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&q=80&w=2000) on `next/image`, hostname "images.unsplash.com" is not configured under images in your `next.config.js`
+See more info: https://nextjs.org/docs/messages/next-image-unconfigured-host
+    at Array.map (<anonymous>)
+    at Home (src/app/page.tsx:41:9)
+  39 |       {/* Cinematic Hero Section */}
+  40 |       <section className="relative h-[85vh] w-full bg-[#111111] overflow-hidden">
+> 41 |         <Image
+     |         ^
+  42 |           src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fi...
+  43 |           alt="Luxury Jewelry Collection"
+  44 |           fill
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+▲ Next.js 16.2.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 725ms
+⚠ `images.domains` is deprecated in favor of `images.remotePatterns`. Please update next.config.ts to protect your application from malicious users.
+
+⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ GET / 200 in 756ms (next.js: 261ms, application-code: 495ms)
+⨯ upstream image response failed for https://images.unsplash.com/photo-1599643478524-fb66f4568ddf?auto=format&fit=crop&q=80&w=800 404
+⨯ upstream image response failed for https://images.unsplash.com/photo-1605100804763-247f66122c81?auto=format&fit=crop&q=80&w=800 404
+[browser] Image with src "https://images.unsplash.com/photo-1599643478524-fb66f4568ddf?auto=format&fit=crop&q=80&w=800" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[browser] Image with src "https://images.unsplash.com/photo-1605100804763-247f66122c81?auto=format&fit=crop&q=80&w=800" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[browser] Image with src "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&q=80&w=800" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[browser] Image with src "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&q=80&w=800" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+ GET / 200 in 25ms (next.js: 9ms, application-code: 16ms)
+ GET /product/1 200 in 1707ms (next.js: 1662ms, application-code: 45ms)
+⨯ upstream image response failed for https://images.unsplash.com/photo-1599643478524-fb66f4568ddf?auto=format&fit=crop&q=80&w=1200 404
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] Image with src "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&q=80&w=1200" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+⨯ upstream image response failed for https://images.unsplash.com/photo-1599643478524-fb66f4568ddf?auto=format&fit=crop&q=80&w=1200 404
+ GET /checkout 200 in 902ms (next.js: 853ms, application-code: 49ms)
+⨯ upstream image response failed for https://images.unsplash.com/photo-1599643478524-fb66f4568ddf?auto=format&fit=crop&q=80&w=1200 404

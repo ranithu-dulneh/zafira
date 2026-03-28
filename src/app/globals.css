@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent-gold: var(--accent-gold);
+  --color-accent-silver: var(--accent-silver);
+  --color-accent-rose: var(--accent-rose);
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-montserrat);
+}
+
+:root {
+  /* Warm light grey-white background */
+  --background: #fcfcfc;
+  /* Deep matte black text */
+  --foreground: #111111;
+
+  /* Accents */
+  --accent-gold: #d4af37;
+  --accent-silver: #e5e4e2;
+  --accent-rose: #b76e79;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+/* Base styles for buttons - sharp edges, no shadows */
+.btn-primary {
+  @apply bg-foreground text-background px-6 py-3 uppercase tracking-wider text-sm font-medium transition-colors hover:bg-black/80;
+}
+
+.btn-ghost {
+  @apply border border-foreground bg-transparent text-foreground px-6 py-3 uppercase tracking-wider text-sm font-medium transition-colors hover:bg-foreground hover:text-background;
+}
+
+/* Hairline dividers */
+.divider {
+  @apply w-full h-px bg-foreground/10;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* Remove default focus outlines but keep for accessibility */
+*:focus-visible {
+  outline: 1px solid var(--foreground);
+  outline-offset: 2px;
+}
