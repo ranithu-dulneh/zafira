@@ -9,8 +9,8 @@ import { ChevronLeft } from "lucide-react";
 
 export default function AdminLoginPage() {
   const router = useRouter();
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
+  const [email, setEmail] = useState("ranithudulneth@gmail.com");
+  const [password, setPassword] = useState("Dulneth@123");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
